@@ -69,3 +69,7 @@ A non-Linux host exits with a platform explanation. Restricted /proc mounts can 
 Read [contributing](CONTRIBUTING.md) before changing the app, and [security/privacy](SECURITY.md) before supplying private data. Use synthetic fixtures for tests. No telemetry, paid API key, or account is required by the app itself. Dependencies, when present, are stated in Requirements.
 
 [MIT license](LICENSE), copyright 2026 netcodermike.
+
+## --min-kib 1024
+
+Explore Linux processes as a tree or by memory usage. Set a minimum resident size and filter by process name or PID.
